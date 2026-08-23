@@ -1,0 +1,189 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University web design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+</head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="eduhub_img/logo.png"></a>
+        <div class="nav-links" id="navlinks">
+            <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="course.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <h1>Our Courses</h1>
+</section>
+<section class="courses">
+    <h1>Courses we offer</h1>
+    <p>BCA,B.SC.CS,MCA,M.SC.CS</p>
+    <div class="row">
+        <div class="course-col">
+            <h3>BCA</h3>
+            <p>
+                The Bachelor of Computer Applications (BCA) program at
+                EduHub University is designed for students who aspire to
+                build successful careers in the fast-growing world of information
+                technology and software development. This undergraduate program
+                provides a strong foundation in computer science, programming,
+                database management, networking, and modern digital technologies
+            </p>
+        </div>
+        <div class="course-col">
+            <h3>B.SC.CS</h3>
+            <p>
+                Welcome to the world of technology and innovation at EduHub University.
+                The Bachelor of Science in Computer Science (B.Sc. CS) is a dynamic
+                undergraduate program designed to build strong foundations in
+                programming, software development, data management, networking,
+                artificial intelligence, and modern computing technologies.
+            </p>
+        </div>
+        <div class="course-col">
+            <h3>MCA</h3>
+            <p>
+                The Master of Computer Applications (MCA) at EduHub University is a
+                dynamic postgraduate program designed to prepare students for
+                successful careers in the rapidly evolving world of information
+                technology and software development. The course provides advanced
+                knowledge in computer applications, programming, database management,
+                networking, artificial intelligence, cloud computing, and software engineering.
+            </p>
+        </div>
+        <div class="course-col">
+            <h3>M.SC.CS</h3>
+            <p>
+                The Master of Science in Computer Science (MSc CS) at EduHub University
+                is a postgraduate program designed to provide students with advanced
+                knowledge and practical skills in modern computing technologies.
+                The course focuses on software development, programming,
+                artificial intelligence, data science, cybersecurity,
+                cloud computing, database management, and research-oriented learning.
+            </p>
+        </div>
+    </div>
+    </section>
+<section class="facilities">
+    <h1>Our Facilities</h1>
+    <p>At EduHub International University, we provide world-class facilities to
+        create an exceptional learning and living experience for students from
+        around the globe.
+        Modern Library
+        A fully equipped digital and physical library with thousands of books,
+        journals, research papers, and online learning resources.
+        Advanced Computer Labs
+        State-of-the-art computer laboratories with high-speed internet,
+        modern software tools, and innovative technology platforms.
+        Smart Classrooms
+        Technology-enabled classrooms featuring interactive smart boards,
+        multimedia systems, and digital learning resources.
+        Research & Innovation Centers
+        Dedicated research facilities that encourage innovation, scientific
+        exploration, and industry-focused projects.
+        Student Accommodation
+        Safe, comfortable, and fully furnished hostels with Wi-Fi,
+        study areas, dining facilities, and 24/7 security.
+        Sports & Recreation
+        Indoor and outdoor sports facilities including football grounds,
+        basketball courts, gymnasium, fitness centers, and recreational spaces.
+        Cafeteria & Dining
+        Multi-cuisine dining facilities offering healthy and nutritious meals
+        in a comfortable environment.
+        High-Speed Wi-Fi Campus
+        Campus-wide internet connectivity ensuring uninterrupted access to
+        educational resources and communication platforms.
+        Career Development Center
+        Professional career guidance, placement assistance, internship
+        opportunities, and skill development programs.
+        Transportation Services
+        Convenient and secure transportation services connecting students
+        and staff to major locations.
+        Health & Wellness Center
+        On-campus medical support, health checkups, counseling services,
+        and emergency assistance.
+        International Student Support
+        Dedicated support services for international students including
+        orientation programs, visa guidance, and cultural integration activities.
+
+        EduHub International University is committed to providing a modern, safe,
+        and innovative campus environment that supports academic excellence, personal
+        growth, and global opportunities.</p>
+    <div class="row">
+        <div class="facilities-col">
+            <img src="eduhub_img/library.png">
+            <h3>World Class Library</h3>
+            <p>Our university library provides access to an extensive collection of
+                books, journals, research papers, and digital resources to support
+                academic excellence. It offers a quiet and modern learning environment
+                that encourages study, research, and innovation.</p>
+        </div>
+        <div class="facilities-col">
+            <img src="eduhub_img/basketball.png">
+            <h3>Largest Play Ground</h3>
+            <p>The university playground provides spacious and well-maintained
+                facilities for various outdoor sports and recreational activities.
+                It promotes physical fitness, teamwork, and a healthy lifestyle
+                while supporting students' overall development.</p>
+        </div>
+        <div class="facilities-col">
+            <img src="eduhub_img/cafeteria.png">
+            <h3>Tasty and Healthy Food</h3>
+            <p>The university cafeteria offers a wide variety of fresh, healthy,
+                and delicious meals in a comfortable and welcoming environment.
+                It serves as a popular gathering place where students can relax,
+                socialize, and enjoy quality food throughout the day.</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>EduHub International University is a premier institution dedicated
+        to providing world-class education, fostering innovation, and
+        empowering students to become future leaders. We offer a dynamic
+        learning environment that combines academic excellence, modern technology,
+        and practical experience to prepare students for successful careers in a
+        rapidly evolving global landscape.</p>
+</section>
+
+
+
+
+
+
+
+<script>
+    var navlinks = document.getElementById("navlinks");
+    function showMenu() {
+        navlinks.style.right="0";
+    }
+    function hideMenu() {
+        navlinks.style.right="-200px";
+    }
+</script>
+
+
+
+</body>
+</html>

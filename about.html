@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University web design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+</head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="eduhub_img/logo.png" alt=""></a>
+        <div class="nav-links" id="navlinks">
+            <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="course.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+    </nav>
+      <h1>About Us</h1>
+</section>
+
+<section class="about-us">
+    <div class="row">
+        <div class="about-col">
+            <h1>We are the world's largest University</h1>
+            <p>We believe education goes beyond the classroom. Our experienced faculty,
+                advanced facilities, research opportunities, and vibrant campus life
+                help students develop critical thinking, creativity, and leadership
+                skills. With a commitment to quality education, diversity, and lifelong
+                learning, EduHub International University inspires students to achieve
+                their full potential and make a positive impact on society.</p>
+            <a href="" class="hero-btn red-btn">EXPLORE NOW</a>
+        </div>
+        <div class="about-col">
+            <img src="eduhub_img/about.jpg" alt="">
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>EduHub International University is a premier institution dedicated
+        to providing world-class education, fostering innovation, and
+        empowering students to become future leaders. We offer a dynamic
+        learning environment that combines academic excellence, modern technology,
+        and practical experience to prepare students for successful careers in a
+        rapidly evolving global landscape.</p>
+</section>
+
+
+
+
+
+
+
+<script>
+    let navlinks = document.getElementById("navlinks");
+    function showMenu() {
+        navlinks.style.right="0";
+    }
+    function hideMenu() {
+        navlinks.style.right="-200px";
+    }
+</script>
+
+
+
+</body>
+</html>
